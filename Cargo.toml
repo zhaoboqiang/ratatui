@@ -135,6 +135,11 @@ string_slice = "warn"
 unnecessary_self_imports = "warn"
 use_self = "warn"
 
+# crossterm master plus bare modifier, lock and keypad keys reported on Windows:
+# https://github.com/zhaoboqiang/crossterm/tree/zhaoboqiang_ex_ratatui
+[patch.crates-io]
+crossterm = { git = "https://github.com/zhaoboqiang/crossterm.git", branch = "zhaoboqiang_ex_ratatui" }
+
 # Improve benchmark consistency
 [profile.bench]
 codegen-units = 1
